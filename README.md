@@ -53,6 +53,7 @@ Below is a detailed comparison of top commercial Food Delivery & POS Integration
 | **[Deliverect Dispatch](https://www.deliverect.com/)** 🛵 | Subsidiary of Deliverect ($1.4B) | **$39 / month** (add-on module) | **14-day free trial** (Requires base Deliverect subscription) | Last-mile courier dispatch coordination, internal driver fleet management, real-time tracking. |
 | **[Orders.co](https://orders.co/)** 📲 | Total Funding: **$10+ Million** | **$59 / month per location** | **14-day free trial** (Includes all-in-one ordering tablet & standard online setup) | Branded online ordering, custom digital menus, commission-free D2C ordering suites. |
 | **[Restoke](https://www.restoke.io/)** 🍳 | Total Funding: **$5+ Million** (Seed/Series A) | **$99 / month per store** | **7-day free trial** (Full access to inventory, recipe costing & order sync) | AI-powered restaurant management, operational workflow automation, stock & delivery management. |
+| **[Machbaro](https://machbaro.com/en)** | **Independent**<br>• Operated by a sole proprietor in Ukraine | **$19.90 / month** (Standard; promotional price $9.90 until February 28) | **30-day free trial** (all features; no credit card required); no permanent free tier | Digital QR menu, QR ordering at the table, commission-free pickup and delivery ordering, kitchen and bar displays; German, English, Polish and Ukrainian |
 
 ---
 
